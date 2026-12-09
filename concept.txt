@@ -1,0 +1,2 @@
+monaco code editor - for editor part
+Yjs - to connect multiple users to the server to work in a sync
